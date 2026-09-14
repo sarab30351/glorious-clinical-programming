@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Participant-level source data
+data/raw/Anonymised_data.xlsx
+
+# Generated datasets
+data/sdtm/
+data/adam/
+
+# Generated outputs
+output/
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+.DS_Store
+data/raw/Anonymised_data.xlsx
+data/sdtm/
+data/adam/
+output/
+.Rhistory
+.RData
+.Rproj.user/
