@@ -15,7 +15,7 @@ Can methylcobalamin reduce capecitabine-induced hand-foot syndrome (HFS) in pati
 - **Analysis:** marginal standardization, sensitivity analyses, mixed models, survival analysis and descriptive safety summaries.
 - **Reporting:** 12 SAS tables and figures, structural validation and an interactive aggregate-results dashboard.
 
-## Selected result
+## Headline result
 
 | Grade ≥2 HFS (ITT) | Placebo | Methylcobalamin |
 |---|---:|---:|
