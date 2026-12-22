@@ -1,0 +1,19 @@
+instrument,visit,arm,mean,sd
+Observed HF-QoL scores,Baseline,Placebo,6.97,7.3
+Observed HF-QoL scores,Baseline,Methylcobalamin,7.27,9.09
+Observed HF-QoL scores,End of cycle 4,Placebo,15.53,9.67
+Observed HF-QoL scores,End of cycle 4,Methylcobalamin,13.46,10.43
+Observed HF-QoL scores,End of treatment,Placebo,13.33,11.3
+Observed HF-QoL scores,End of treatment,Methylcobalamin,13.09,11.08
+QLQ-C30 source-reported total,Baseline,Placebo,40.08,8.14
+QLQ-C30 source-reported total,Baseline,Methylcobalamin,41.1,10.84
+QLQ-C30 source-reported total,End of cycle 4,Placebo,52.49,14.18
+QLQ-C30 source-reported total,End of cycle 4,Methylcobalamin,54.07,16.39
+QLQ-C30 source-reported total,End of treatment,Placebo,47.18,11.41
+QLQ-C30 source-reported total,End of treatment,Methylcobalamin,48.22,12.49
+QLQ-BR23 source-reported total,Baseline,Placebo,35.63,4.94
+QLQ-BR23 source-reported total,Baseline,Methylcobalamin,36.63,6.25
+QLQ-BR23 source-reported total,End of cycle 4,Placebo,45.42,9.6
+QLQ-BR23 source-reported total,End of cycle 4,Methylcobalamin,47.03,12.44
+QLQ-BR23 source-reported total,End of treatment,Placebo,38.33,6.47
+QLQ-BR23 source-reported total,End of treatment,Methylcobalamin,38.75,7.43

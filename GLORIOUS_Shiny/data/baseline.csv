@@ -1,0 +1,30 @@
+section,statistic,placebo,methylcobalamin,total
+Age (years),n,117,117,234
+Age (years),Mean (SD),49.01 (11.06),51.38 (10.97),50.20 (11.05)
+Age (years),"Median (Q1, Q3)","48.0 (40.0, 58.0)","51.0 (43.0, 59.0)","50.0 (41.0, 59.0)"
+Age (years),"Min, Max","28.0, 75.0","27.0, 75.0","27.0, 75.0"
+Age group,<60,93 (79.5),90 (76.9),183 (78.2)
+Age group,>=60,24 (20.5),27 (23.1),51 (21.8)
+Menopausal status,POSTMENOPAUSAL,51 (43.6),59 (50.4),110 (47.0)
+Menopausal status,PREMENOPAUSAL,66 (56.4),58 (49.6),124 (53.0)
+TNM stage,I,13 (11.1),14 (12.0),27 (11.5)
+TNM stage,II,81 (69.2),82 (70.1),163 (69.7)
+TNM stage,III,23 (19.7),21 (17.9),44 (18.8)
+Hormone receptor status,NEGATIVE,78 (66.7),78 (66.7),156 (66.7)
+Hormone receptor status,POSITIVE,39 (33.3),39 (33.3),78 (33.3)
+Previous chemotherapy,ANTHRACYCLINE AND TAXANE,100 (85.5),103 (88.0),203 (86.8)
+Previous chemotherapy,NONE,10 (8.5),7 (6.0),17 (7.3)
+Previous chemotherapy,TAXANE,7 (6.0),7 (6.0),14 (6.0)
+Study centre,1,79 (67.5),83 (70.9),162 (69.2)
+Study centre,2,6 (5.1),3 (2.6),9 (3.8)
+Study centre,3,1 (0.9),3 (2.6),4 (1.7)
+Study centre,4,7 (6.0),4 (3.4),11 (4.7)
+Study centre,5,5 (4.3),5 (4.3),10 (4.3)
+Study centre,6,4 (3.4),4 (3.4),8 (3.4)
+Study centre,7,15 (12.8),15 (12.8),30 (12.8)
+Capecitabine dose (mg/day),n,117,117,234
+Capecitabine dose (mg/day),Mean (SD),3102.56 (368.70),3076.92 (407.98),3089.74 (388.21)
+Capecitabine dose (mg/day),"Median (Q1, Q3)","3000.0 (3000.0, 3500.0)","3000.0 (3000.0, 3500.0)","3000.0 (3000.0, 3500.0)"
+Capecitabine dose (mg/day),"Min, Max","2000.0, 4000.0","2000.0, 4000.0","2000.0, 4000.0"
+Capecitabine dose category (mg/day),<=3000,79 (67.5),81 (69.2),160 (68.4)
+Capecitabine dose category (mg/day),>3000,38 (32.5),36 (30.8),74 (31.6)

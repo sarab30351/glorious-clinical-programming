@@ -1,0 +1,5 @@
+population,arm,events,n,observed_pct,standardized_pct,missing
+ITT,Placebo,34,117,29.1,29.03,0
+ITT,Methylcobalamin,17,117,14.5,14.59,0
+Reconstructed PP,Placebo,34,115,29.57,29.51,0
+Reconstructed PP,Methylcobalamin,17,115,14.78,14.86,0

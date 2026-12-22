@@ -1,0 +1,10 @@
+section,statistic,placebo,methylcobalamin,total
+Analysis populations,Randomized,117 (100.0),117 (100.0),234 (100.0)
+Analysis populations,ITT population,117 (100.0),117 (100.0),234 (100.0)
+Analysis populations,Reconstructed PP,115 (98.3),115 (98.3),230 (98.3)
+Analysis populations,Excluded from PP,2 (1.7),2 (1.7),4 (1.7)
+Treatment compliance,Compliance recorded,117 (100.0),117 (100.0),234 (100.0)
+Treatment compliance,Compliance below 80%,2 (1.7),2 (1.7),4 (1.7)
+Treatment compliance,"Mean compliance (SD), %",98.47 (4.23),98.58 (3.88),98.53 (4.05)
+Treatment modification,HFS-related modification,16 (13.7),9 (7.7),25 (10.7)
+Treatment modification,Non-HFS-related modification,3 (2.6),3 (2.6),6 (2.6)

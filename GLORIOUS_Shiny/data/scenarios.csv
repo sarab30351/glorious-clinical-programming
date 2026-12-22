@@ -1,0 +1,5 @@
+scenario,description,placebo_events,methyl_events,n_per_arm,rd_pp,rr
+S0,Observed outcomes,34,17,117,-14.53,0.5
+S1,Methylcobalamin non-events reassigned,34,20,117,-11.97,0.588
+S2,Placebo non-events reassigned,35,17,117,-15.38,0.486
+S3,All affected non-events reassigned,35,20,117,-12.82,0.571

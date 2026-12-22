@@ -1,0 +1,17 @@
+endpoint,statistic,arm,n
+Disease-free survival (DFS),"Observed events, n",Placebo,5
+Disease-free survival (DFS),"Observed events, n",Methylcobalamin,3
+Disease-free survival (DFS),"Censored participants, n",Placebo,112
+Disease-free survival (DFS),"Censored participants, n",Methylcobalamin,114
+Disease-free survival (DFS),"At risk at 1 year, n",Placebo,113
+Disease-free survival (DFS),"At risk at 1 year, n",Methylcobalamin,110
+Disease-free survival (DFS),"At risk at 2 years, n",Placebo,62
+Disease-free survival (DFS),"At risk at 2 years, n",Methylcobalamin,61
+Overall survival (OS),"Observed events, n",Placebo,3
+Overall survival (OS),"Observed events, n",Methylcobalamin,1
+Overall survival (OS),"Censored participants, n",Placebo,114
+Overall survival (OS),"Censored participants, n",Methylcobalamin,116
+Overall survival (OS),"At risk at 1 year, n",Placebo,115
+Overall survival (OS),"At risk at 1 year, n",Methylcobalamin,112
+Overall survival (OS),"At risk at 2 years, n",Placebo,63
+Overall survival (OS),"At risk at 2 years, n",Methylcobalamin,62

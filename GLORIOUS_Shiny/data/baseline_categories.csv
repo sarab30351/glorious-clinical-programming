@@ -1,0 +1,43 @@
+section,category,arm,n,percent
+Age group,<60,Placebo,93,79.5
+Age group,<60,Methylcobalamin,90,76.9
+Age group,>=60,Placebo,24,20.5
+Age group,>=60,Methylcobalamin,27,23.1
+Menopausal status,POSTMENOPAUSAL,Placebo,51,43.6
+Menopausal status,POSTMENOPAUSAL,Methylcobalamin,59,50.4
+Menopausal status,PREMENOPAUSAL,Placebo,66,56.4
+Menopausal status,PREMENOPAUSAL,Methylcobalamin,58,49.6
+TNM stage,I,Placebo,13,11.1
+TNM stage,I,Methylcobalamin,14,12.0
+TNM stage,II,Placebo,81,69.2
+TNM stage,II,Methylcobalamin,82,70.1
+TNM stage,III,Placebo,23,19.7
+TNM stage,III,Methylcobalamin,21,17.9
+Hormone receptor status,NEGATIVE,Placebo,78,66.7
+Hormone receptor status,NEGATIVE,Methylcobalamin,78,66.7
+Hormone receptor status,POSITIVE,Placebo,39,33.3
+Hormone receptor status,POSITIVE,Methylcobalamin,39,33.3
+Previous chemotherapy,ANTHRACYCLINE AND TAXANE,Placebo,100,85.5
+Previous chemotherapy,ANTHRACYCLINE AND TAXANE,Methylcobalamin,103,88.0
+Previous chemotherapy,NONE,Placebo,10,8.5
+Previous chemotherapy,NONE,Methylcobalamin,7,6.0
+Previous chemotherapy,TAXANE,Placebo,7,6.0
+Previous chemotherapy,TAXANE,Methylcobalamin,7,6.0
+Study centre,1,Placebo,79,67.5
+Study centre,1,Methylcobalamin,83,70.9
+Study centre,2,Placebo,6,5.1
+Study centre,2,Methylcobalamin,3,2.6
+Study centre,3,Placebo,1,0.9
+Study centre,3,Methylcobalamin,3,2.6
+Study centre,4,Placebo,7,6.0
+Study centre,4,Methylcobalamin,4,3.4
+Study centre,5,Placebo,5,4.3
+Study centre,5,Methylcobalamin,5,4.3
+Study centre,6,Placebo,4,3.4
+Study centre,6,Methylcobalamin,4,3.4
+Study centre,7,Placebo,15,12.8
+Study centre,7,Methylcobalamin,15,12.8
+Capecitabine dose category (mg/day),<=3000,Placebo,79,67.5
+Capecitabine dose category (mg/day),<=3000,Methylcobalamin,81,69.2
+Capecitabine dose category (mg/day),>3000,Placebo,38,32.5
+Capecitabine dose category (mg/day),>3000,Methylcobalamin,36,30.8

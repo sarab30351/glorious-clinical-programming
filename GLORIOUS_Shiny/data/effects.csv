@@ -1,0 +1,7 @@
+population,method,measure,estimate,lower,upper,source
+ITT,Adjusted,RD,-14.45,-24.72,-4.17,T14.2.1
+ITT,Adjusted,RR,0.502,0.3,0.84,T14.2.1
+ITT,Unadjusted,RD,-14.53,-24.94,-4.12,T14.2.1
+ITT,Unadjusted,RR,0.5,0.296,0.843,T14.2.1
+Reconstructed PP,Adjusted,RD,-14.66,-25.11,-4.21,T14.2.2
+Reconstructed PP,Adjusted,RR,0.503,0.301,0.841,T14.2.2

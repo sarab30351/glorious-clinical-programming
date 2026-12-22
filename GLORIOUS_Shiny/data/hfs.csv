@@ -1,0 +1,19 @@
+section,category,arm,n,percent
+Final HFS grade,Grade 0,Placebo,50,42.7
+Final HFS grade,Grade 0,Methylcobalamin,57,48.7
+Final HFS grade,Grade 1,Placebo,33,28.2
+Final HFS grade,Grade 1,Methylcobalamin,43,36.8
+Final HFS grade,Grade 2,Placebo,29,24.8
+Final HFS grade,Grade 2,Methylcobalamin,14,12.0
+Final HFS grade,Grade 3,Placebo,5,4.3
+Final HFS grade,Grade 3,Methylcobalamin,3,2.6
+HFS-related capecitabine modification,Any modification,Placebo,16,13.7
+HFS-related capecitabine modification,Any modification,Methylcobalamin,9,7.7
+HFS-related capecitabine modification,No modification,Placebo,101,86.3
+HFS-related capecitabine modification,No modification,Methylcobalamin,108,92.3
+HFS-related capecitabine modification,25% dose reduction,Placebo,7,6.0
+HFS-related capecitabine modification,25% dose reduction,Methylcobalamin,6,5.1
+HFS-related capecitabine modification,50% dose reduction,Placebo,6,5.1
+HFS-related capecitabine modification,50% dose reduction,Methylcobalamin,2,1.7
+HFS-related capecitabine modification,Discontinuation,Placebo,3,2.6
+HFS-related capecitabine modification,Discontinuation,Methylcobalamin,1,0.9

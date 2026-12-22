@@ -1,0 +1,61 @@
+category,arm,threshold,n,percent
+ALP INCREASED,Placebo,Any recorded grade >0,18,15.38
+ALP INCREASED,Placebo,Grade 3+,0,0.0
+ALP INCREASED,Methylcobalamin,Any recorded grade >0,23,19.66
+ALP INCREASED,Methylcobalamin,Grade 3+,0,0.0
+ALT INCREASED,Placebo,Any recorded grade >0,20,17.09
+ALT INCREASED,Placebo,Grade 3+,0,0.0
+ALT INCREASED,Methylcobalamin,Any recorded grade >0,25,21.37
+ALT INCREASED,Methylcobalamin,Grade 3+,0,0.0
+ANAEMIA,Placebo,Any recorded grade >0,36,30.77
+ANAEMIA,Placebo,Grade 3+,0,0.0
+ANAEMIA,Methylcobalamin,Any recorded grade >0,33,28.21
+ANAEMIA,Methylcobalamin,Grade 3+,0,0.0
+AST INCREASED,Placebo,Any recorded grade >0,24,20.51
+AST INCREASED,Placebo,Grade 3+,0,0.0
+AST INCREASED,Methylcobalamin,Any recorded grade >0,20,17.09
+AST INCREASED,Methylcobalamin,Grade 3+,0,0.0
+BILIRUBIN LEVEL INCREASED,Placebo,Any recorded grade >0,20,17.09
+BILIRUBIN LEVEL INCREASED,Placebo,Grade 3+,0,0.0
+BILIRUBIN LEVEL INCREASED,Methylcobalamin,Any recorded grade >0,15,12.82
+BILIRUBIN LEVEL INCREASED,Methylcobalamin,Grade 3+,0,0.0
+CREATININE INCREASED,Placebo,Any recorded grade >0,3,2.56
+CREATININE INCREASED,Placebo,Grade 3+,0,0.0
+CREATININE INCREASED,Methylcobalamin,Any recorded grade >0,4,3.42
+CREATININE INCREASED,Methylcobalamin,Grade 3+,0,0.0
+DIARRHOEA,Placebo,Any recorded grade >0,15,12.82
+DIARRHOEA,Placebo,Grade 3+,0,0.0
+DIARRHOEA,Methylcobalamin,Any recorded grade >0,18,15.38
+DIARRHOEA,Methylcobalamin,Grade 3+,0,0.0
+FATIGUE,Placebo,Any recorded grade >0,13,11.11
+FATIGUE,Placebo,Grade 3+,0,0.0
+FATIGUE,Methylcobalamin,Any recorded grade >0,12,10.26
+FATIGUE,Methylcobalamin,Grade 3+,0,0.0
+LEUKOPENIA,Placebo,Any recorded grade >0,35,29.91
+LEUKOPENIA,Placebo,Grade 3+,3,2.56
+LEUKOPENIA,Methylcobalamin,Any recorded grade >0,35,29.91
+LEUKOPENIA,Methylcobalamin,Grade 3+,4,3.42
+LYMPHOPENIA,Placebo,Any recorded grade >0,55,47.01
+LYMPHOPENIA,Placebo,Grade 3+,13,11.11
+LYMPHOPENIA,Methylcobalamin,Any recorded grade >0,46,39.32
+LYMPHOPENIA,Methylcobalamin,Grade 3+,10,8.55
+NAUSEA,Placebo,Any recorded grade >0,12,10.26
+NAUSEA,Placebo,Grade 3+,0,0.0
+NAUSEA,Methylcobalamin,Any recorded grade >0,8,6.84
+NAUSEA,Methylcobalamin,Grade 3+,0,0.0
+NEUTROPENIA,Placebo,Any recorded grade >0,33,28.21
+NEUTROPENIA,Placebo,Grade 3+,6,5.13
+NEUTROPENIA,Methylcobalamin,Any recorded grade >0,33,28.21
+NEUTROPENIA,Methylcobalamin,Grade 3+,3,2.56
+PLATELET COUNT DECREASED,Placebo,Any recorded grade >0,25,21.37
+PLATELET COUNT DECREASED,Placebo,Grade 3+,1,0.85
+PLATELET COUNT DECREASED,Methylcobalamin,Any recorded grade >0,20,17.09
+PLATELET COUNT DECREASED,Methylcobalamin,Grade 3+,0,0.0
+STOMATITIS,Placebo,Any recorded grade >0,12,10.26
+STOMATITIS,Placebo,Grade 3+,0,0.0
+STOMATITIS,Methylcobalamin,Any recorded grade >0,17,14.53
+STOMATITIS,Methylcobalamin,Grade 3+,1,0.85
+VOMITING,Placebo,Any recorded grade >0,6,5.13
+VOMITING,Placebo,Grade 3+,0,0.0
+VOMITING,Methylcobalamin,Any recorded grade >0,3,2.56
+VOMITING,Methylcobalamin,Grade 3+,0,0.0

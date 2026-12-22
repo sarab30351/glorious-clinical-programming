@@ -1,0 +1,9 @@
+endpoint,year,arm,estimate,lower,upper
+Disease-free survival (DFS),1,Placebo,97.44,92.26,99.17
+Disease-free survival (DFS),1,Methylcobalamin,98.29,93.34,99.57
+Disease-free survival (DFS),2,Placebo,95.68,89.93,98.18
+Disease-free survival (DFS),2,Methylcobalamin,98.29,93.34,99.57
+Overall survival (OS),1,Placebo,99.15,94.09,99.88
+Overall survival (OS),1,Methylcobalamin,99.15,94.09,99.88
+Overall survival (OS),2,Placebo,97.3,91.84,99.12
+Overall survival (OS),2,Methylcobalamin,99.15,94.09,99.88
