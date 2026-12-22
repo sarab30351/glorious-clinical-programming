@@ -9,6 +9,10 @@ Can methylcobalamin reduce capecitabine-induced hand-foot syndrome (HFS) in pati
 ## From source data to results
 
 ```mermaid
+---
+config:
+  fontFamily: "Avenir Next, Avenir, Arial, sans-serif"
+---
 flowchart LR
     A["Public trial data"] --> B["CDISC-informed SDTM"]
     B --> C["ADaM"]
