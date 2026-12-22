@@ -1,0 +1,859 @@
+# Statistical Analysis Plan
+
+## Independent Re-analysis of the GLORIOUS Trial
+
+**Study:** The Efficacy and Safety of Methylcobalamin in the Prevention of Capecitabine-Induced Hand-foot Syndrome  
+**Protocol code:** GLORIOUS  
+**Protocol version:** 1.1, 03 February 2021  
+**Study phase:** Phase III  
+**SAP version:** 1.0  
+**SAP date:** 14 September 2026  
+**Author:** Sara Berberi  
+
+---
+
+## 1. Purpose
+
+This Statistical Analysis Plan describes an independent re-analysis of the
+publicly available participant-level data from the GLORIOUS trial.
+
+The primary objective of this SAP is to prespecify the statistical methods used
+for the independent analysis before execution of the planned primary
+re-analysis.
+
+The original trial has already been completed and published, and the original
+study results were publicly available before development of this SAP.
+Accordingly, this document does not represent prospective prespecification of
+the original GLORIOUS trial.
+
+Version 1.0 will be finalized before execution of the independent primary
+analysis. Any subsequent changes will be documented as SAP deviations.
+
+---
+
+## 2. Study overview
+
+GLORIOUS was a prospective, multicentre, double-blind, randomized,
+placebo-controlled Phase III investigator-initiated trial conducted at seven
+study centres.
+
+Eligible participants had HER2-negative early breast cancer and were scheduled
+to receive adjuvant capecitabine.
+
+Participants were randomized 1:1 to:
+
+1. methylcobalamin 0.5 mg orally three times daily; or
+2. matching placebo,
+
+in addition to capecitabine.
+
+Randomization was stratified by:
+
+- hormone receptor status; and
+- study centre.
+
+The randomized intervention was administered for a maximum of eight
+21-day capecitabine cycles.
+
+The planned sample size was 234 participants.
+
+---
+
+## 3. Objectives
+
+### 3.1 Primary objective
+
+To evaluate whether assignment to methylcobalamin reduces the risk of grade ≥2
+capecitabine-induced hand-foot syndrome compared with placebo.
+
+### 3.2 Secondary objectives
+
+The secondary objectives of this re-analysis are:
+
+- to describe HFS severity across capecitabine treatment cycles;
+- to compare HFS-related capecitabine modification between treatment groups;
+- to compare the incidence of grade 2 and grade 3 HFS separately;
+- to evaluate HFS-specific quality of life during treatment;
+- to evaluate broader cancer-related quality-of-life outcomes;
+- to summarize disease-free survival and overall survival;
+- to summarize available adverse-event information; and
+- to describe time to grade ≥2 HFS to the extent supported by the public data.
+
+HF-QoL will be considered the principal patient-reported outcome.
+
+QLQ-C30 and QLQ-BR23 will be considered supporting patient-reported outcomes.
+
+---
+
+## 4. Primary estimand
+
+### 4.1 Treatment conditions
+
+The treatment comparison is assignment to:
+
+- methylcobalamin plus protocol-directed capecitabine; versus
+- placebo plus protocol-directed capecitabine.
+
+### 4.2 Population
+
+The population consists of all randomized GLORIOUS participants.
+
+### 4.3 Variable
+
+The primary variable is occurrence of grade ≥2 HFS during the capecitabine
+treatment period.
+
+The endpoint will be coded:
+
+- 1 = final HFS grade 2 or 3;
+- 0 = final HFS grade 0 or 1.
+
+The primary endpoint will be derived from the final adjudicated HFS grade.
+
+The binary `outcome` variable supplied in the public dataset will be used as an
+independent consistency check of the derivation.
+
+### 4.4 Intercurrent events
+
+Intercurrent events relevant to the primary question include:
+
+- non-HFS-related capecitabine dose reduction;
+- non-HFS-related capecitabine discontinuation;
+- non-initiation of randomized study treatment; and
+- discontinuation of randomized study treatment.
+
+### 4.5 Intercurrent-event strategy
+
+A treatment-policy strategy will be used.
+
+Participants will therefore remain analyzed according to randomized treatment
+assignment regardless of subsequent treatment modification or discontinuation,
+provided that the primary HFS outcome is observed.
+
+This estimand targets the effect of assignment to methylcobalamin within the
+actual treatment pathway observed in the trial.
+
+It does not attempt to isolate the biological effect that would have occurred
+under identical capecitabine exposure in all participants.
+
+### 4.6 Population-level summary
+
+The primary treatment effect will be the adjusted risk difference:
+
+    standardized risk under methylcobalamin
+    minus
+    standardized risk under placebo.
+
+Negative values favor methylcobalamin.
+
+The adjusted risk ratio will be reported as a supporting relative effect
+measure.
+
+---
+
+## 5. Hypothetical estimand of scientific interest
+
+A secondary scientific question concerns what the HFS risk would have been had
+participants remained on their planned capecitabine exposure.
+
+This would require a hypothetical strategy for non-HFS-related capecitabine
+reduction or discontinuation.
+
+The public dataset identifies whether such a modification occurred but does not
+provide sufficient information on its timing relative to HFS development.
+
+The counterfactual outcome under continued capecitabine exposure therefore
+cannot be estimated robustly from the public dataset without substantial
+unsupported assumptions.
+
+This hypothetical estimand will not be formally estimated.
+
+The limitation will instead be addressed through sensitivity analysis and
+explicit discussion.
+
+---
+
+## 6. Analysis populations
+
+### 6.1 Intention-to-treat population
+
+The ITT population will contain all randomized participants.
+
+Participants will be analyzed according to randomized treatment assignment.
+
+The ITT population will be the primary efficacy population.
+
+Participants will not be removed from the ITT population solely because of:
+
+- non-initiation of assigned treatment;
+- treatment discontinuation;
+- capecitabine dose modification; or
+- poor treatment adherence.
+
+Missing endpoint data will be handled separately from analysis-population
+membership.
+
+### 6.2 Per-protocol population
+
+The original protocol defines the PP population as participants who:
+
+- received assigned treatment;
+- received at least 80% of the required study-treatment doses; and
+- had no clinically significant protocol deviations, including prohibited
+  drug use or participation in another clinical trial.
+
+The public dataset contains treatment-compliance information but does not
+contain sufficient information to establish every protocol-deviation criterion.
+
+A PP sensitivity analysis will therefore only be performed if a defensible
+operational PP definition can be constructed from the available data.
+
+Any operational modification of the protocol definition will be documented
+before PP results are generated.
+
+### 6.3 Safety population
+
+The protocol defines the safety population as participants who:
+
+- received at least one dose of randomized study treatment; and
+- have safety assessment data.
+
+The safety population will be derived only to the extent that these criteria can
+be established from the public dataset.
+
+If receipt of at least one randomized-treatment dose cannot be established
+reliably, safety summaries will instead be explicitly labeled as analyses of
+participants with available safety data.
+
+---
+
+## 7. General statistical principles
+
+The primary independent analysis will use a two-sided inferential framework.
+
+Unless otherwise specified:
+
+- treatment effects will be reported with two-sided 95% confidence intervals;
+- the nominal two-sided significance level will be 0.05;
+- treatment-effect estimates and confidence intervals will be emphasized over
+  isolated P values;
+- efficacy analyses will use randomized treatment assignment;
+- the primary adjusted model will include the prespecified randomization
+  stratification factors, HR status and study centre; and
+- no hypothesis tests will be performed to compare baseline characteristics
+  between randomized treatment groups.
+
+Continuous variables will generally be summarized using:
+
+- n;
+- mean;
+- standard deviation;
+- median;
+- first quartile;
+- third quartile;
+- minimum; and
+- maximum.
+
+Categorical variables will be summarized using frequencies and percentages.
+
+Missing values will not be included in percentage denominators unless otherwise
+specified.
+
+---
+
+## 8. Participant disposition and baseline characteristics
+
+Participant disposition will be summarized by randomized treatment group.
+
+Where supported by the data, summaries will include:
+
+- randomized participants;
+- participants included in each analysis population;
+- available treatment-compliance information; and
+- available treatment-modification information.
+
+Baseline characteristics will include available variables relevant to the trial,
+including:
+
+- age;
+- menopausal status;
+- TNM stage;
+- hormone receptor status;
+- previous chemotherapy;
+- study centre; and
+- starting capecitabine dose.
+
+Baseline tables will be descriptive.
+
+No significance tests of baseline imbalance will be performed.
+
+---
+
+## 9. Primary efficacy analysis
+
+### 9.1 Endpoint
+
+The primary endpoint is occurrence of grade ≥2 HFS during the treatment period.
+
+HFS was assessed using CTCAE version 5.0.
+
+The primary analysis will use the ITT population.
+
+### 9.2 Primary model
+
+A logistic regression model will be fitted with:
+
+- randomized treatment;
+- hormone receptor status; and
+- study centre
+
+as explanatory variables.
+
+The logistic-regression odds ratio will not be used as the primary treatment
+effect.
+
+The model will instead be used to generate standardized predicted risks.
+
+### 9.3 Marginal standardization
+
+For each participant, the probability of grade ≥2 HFS will be predicted twice:
+
+1. assuming that participant received methylcobalamin; and
+2. assuming that participant received placebo.
+
+All other participant characteristics will remain unchanged.
+
+Predicted probabilities will then be averaged across the ITT population under
+each treatment condition.
+
+These averages will represent:
+
+- the standardized HFS risk under methylcobalamin; and
+- the standardized HFS risk under placebo.
+
+### 9.4 Primary effect measure
+
+The primary treatment effect will be:
+
+    standardized methylcobalamin risk
+    minus
+    standardized placebo risk.
+
+The result will be expressed as an absolute risk difference.
+
+A negative risk difference indicates a lower risk of grade ≥2 HFS under
+methylcobalamin.
+
+### 9.5 Supporting risk ratio
+
+The adjusted risk ratio will be calculated as:
+
+    standardized methylcobalamin risk
+    /
+    standardized placebo risk.
+
+A risk ratio below 1 favors methylcobalamin.
+
+### 9.6 Confidence intervals
+
+Two-sided 95% confidence intervals for the standardized risk difference and
+risk ratio will be estimated using participant-level nonparametric bootstrap
+resampling.
+
+A total of 2,000 bootstrap replicates will be used.
+
+Bootstrap resampling will be performed within randomized treatment groups to
+preserve the randomized group sizes.
+
+The primary model and marginal standardization procedure will be repeated in
+each bootstrap sample.
+
+Percentile-based 95% bootstrap confidence intervals will be reported.
+
+The number of bootstrap replicates in which the model cannot be estimated will
+be recorded.
+
+If model-estimation failure is sufficiently frequent to invalidate the planned
+bootstrap procedure, this will be documented as an SAP deviation before an
+alternative confidence-interval method is implemented.
+
+### 9.7 Unadjusted supporting estimates
+
+The following unadjusted estimates will also be reported:
+
+- HFS risk in each randomized treatment group;
+- unadjusted risk difference;
+- unadjusted risk ratio; and
+- corresponding two-sided 95% confidence intervals.
+
+These analyses are supporting rather than primary.
+
+### 9.8 Reproduction of the original inferential analysis
+
+The original trial's one-sided Cochran-Mantel-Haenszel superiority analysis will
+be reproduced as a supporting analysis.
+
+The test will use:
+
+- a one-sided significance level of 0.025; and
+- stratification by HR status and study centre where estimable.
+
+This analysis is included to assess consistency with the original trial
+methodology.
+
+The independent re-analysis will otherwise use two-sided inference.
+
+---
+
+## 10. Missing primary endpoint data
+
+Randomized participants will remain members of the ITT population even when the
+primary outcome is missing.
+
+Missing grade ≥2 HFS status will not automatically be classified as absence of
+HFS.
+
+The primary model will use participants for whom the primary endpoint is
+observed.
+
+The number and percentage of participants with missing primary outcomes will be
+reported by treatment group.
+
+Because the expected amount of missing primary outcome data is small, a complex
+model-based imputation procedure will not be used routinely.
+
+Sensitivity analyses will instead evaluate how strongly the primary conclusion
+depends on assumptions about missing outcomes.
+
+These will include, where relevant:
+
+- assigning all missing outcomes as grade ≥2 HFS;
+- assigning all missing outcomes as no grade ≥2 HFS;
+- an unfavorable scenario for methylcobalamin;
+- an unfavorable scenario for placebo; and
+- additional tipping-point scenarios if required.
+
+The purpose is to determine whether plausible reassignment of the small number
+of missing outcomes could materially alter the primary conclusion.
+
+---
+
+## 11. Sensitivity analysis for treatment modification
+
+Participants with non-HFS-related capecitabine reduction or discontinuation will
+be identified and summarized descriptively.
+
+The following available information will be reviewed:
+
+- randomized treatment;
+- degree of capecitabine modification;
+- cycle-specific HFS history;
+- final HFS grade;
+- starting capecitabine dose; and
+- randomized-treatment compliance.
+
+The public dataset does not contain the timing of the non-HFS-related
+capecitabine modification.
+
+Therefore, its temporal ordering relative to HFS development cannot always be
+established.
+
+No formal hypothetical analysis assuming uninterrupted capecitabine exposure
+will be conducted.
+
+The effect of these cases on the robustness of the primary result will instead
+be evaluated using transparent sensitivity scenarios where appropriate.
+
+---
+
+## 12. Per-protocol sensitivity analysis
+
+If the PP population can be reconstructed defensibly from the public dataset,
+the primary efficacy analysis will be repeated in that population.
+
+The PP analysis will be considered supportive.
+
+Differences between ITT and PP results will be interpreted in relation to
+adherence and population definition rather than by comparing whether one
+analysis is statistically significant and the other is not.
+
+---
+
+## 13. Secondary HFS analyses
+
+### 13.1 HFS grade by treatment cycle
+
+The public dataset contains HFS grade variables for cycles 1 through 8.
+
+However, the released data do not contain a separate indicator identifying
+whether each cycle-specific HFS assessment was actually performed. All participants have numeric values in the cycle-specific fields, while published aggregate results show decreasing cycle-specific denominators. These decreasing denominators largely reflect removal of participants after their first grade ≥2 HFS occurrence and therefore do not, by themselves, establish whether later cycle assessments were performed.
+
+Therefore, cycle-specific values of 0 cannot automatically be interpreted as
+confirmed grade-0 assessments after treatment withdrawal or discontinuation.
+
+Cycle-specific HFS distributions will be reproduced only if the population
+contributing to each cycle can be identified defensibly from the available
+source information.
+
+If participant-level cycle availability cannot be reconstructed, the
+cycle-specific HFS variables will be treated as limited descriptive source data
+and no participant-level inferential analysis will be performed.
+
+No longitudinal treatment-effect model is planned for cycle-specific HFS grades
+in SAP Version 1.0.
+
+### 13.2 Grade 2 and grade 3 HFS
+
+Grade 2 and grade 3 HFS will be summarized separately by randomized treatment
+group.
+
+These analyses will be supportive.
+
+### 13.3 HFS-related capecitabine modification
+
+The released dataset records HFS-related capecitabine dose reduction or
+discontinuation as:
+
+- 25% reduction;
+- 50% reduction; or
+- 100% discontinuation.
+
+The frequency and degree of HFS-related modification will be summarized by
+randomized treatment group.
+
+Because the public dataset does not contain modification dates, no
+time-to-modification analysis will be performed.
+
+Any attempt to reproduce the protocol-specific definition of the
+HFS-related reduction-discontinuation endpoint will require an unambiguous
+mapping between the protocol definition and released coding.
+
+If such mapping cannot be justified, the released categories will be reported
+descriptively without claiming exact reproduction of the protocol endpoint.
+
+---
+
+## 14. Time to grade ≥2 HFS
+
+The protocol defines time to grade ≥2 HFS as the time from first capecitabine
+use to occurrence of grade ≥2 HFS.
+
+The public dataset contains the initiation day of grade 2 or grade 3 HFS for
+participants experiencing the event.
+
+However, exact participant-specific censoring times are not available for
+participants who remain event-free.
+
+Therefore, a formal Kaplan-Meier analysis of time to grade ≥2 HFS will not be
+performed in the primary portfolio analysis.
+
+Among participants who develop grade ≥2 HFS, observed initiation times will be
+summarized descriptively by treatment group using:
+
+- n;
+- median;
+- first and third quartiles; and
+- range.
+
+These summaries describe observed event times among cases and must not be
+interpreted as estimates of median time to HFS in the randomized population.
+
+No censoring time will be invented from the planned eight-cycle treatment
+schedule.
+
+---
+
+## 15. HF-QoL analysis
+
+### 15.1 Objective
+
+HF-QoL will be the principal patient-reported outcome.
+
+The objective is to evaluate whether methylcobalamin affects the post-baseline
+HF-QoL profile during capecitabine treatment compared with placebo.
+
+### 15.2 Assessments
+
+HF-QoL is available at:
+
+- baseline;
+- end of cycle 4; and
+- end of capecitabine treatment.
+
+The two post-baseline observations will be analyzed jointly.
+
+### 15.3 Model
+
+A repeated-measures mixed model will be fitted to post-baseline HF-QoL scores.
+
+Fixed effects will include:
+
+- randomized treatment;
+- visit;
+- treatment-by-visit interaction;
+- baseline HF-QoL;
+- hormone receptor status; and
+- study centre.
+
+Repeated measurements will be modeled within participant.
+
+An unstructured covariance matrix will be used.
+
+Restricted maximum likelihood estimation will be used.
+
+Degrees of freedom and standard errors will be adjusted using the
+Kenward-Roger method.
+
+### 15.4 Estimates
+
+Adjusted treatment differences with two-sided 95% confidence intervals will be
+reported separately for:
+
+- end of cycle 4; and
+- end of treatment.
+
+A joint test of the post-baseline treatment profile will also be reported.
+
+The treatment-by-visit interaction will evaluate whether the magnitude of the
+treatment effect differs between the two post-baseline visits.
+
+### 15.5 Missing HF-QoL observations
+
+The mixed model will use available repeated measurements without single
+imputation.
+
+The amount and pattern of missing HF-QoL data will be summarized by treatment
+group and visit.
+
+Inference from the mixed model relies on the assumptions of the specified
+repeated-measures model, including the assumption that missing post-baseline
+measurements can be handled under the model's likelihood framework.
+
+No additional model-based sensitivity analysis for HF-QoL missingness is
+planned unless missingness is substantial or clearly differential between
+treatment groups.
+
+---
+
+## 16. Supporting quality-of-life outcomes
+
+QLQ-C30 and QLQ-BR23 will be treated as supporting patient-reported outcomes.
+
+Scores will be summarized by treatment group at:
+
+- baseline;
+- end of cycle 4; and
+- end of treatment.
+
+Where appropriate, the repeated-measures framework described for HF-QoL may be
+applied as a supporting analysis.
+
+These analyses will not be considered confirmatory.
+
+---
+
+## 17. Disease-free survival
+
+DFS is defined as time from randomization to:
+
+- recurrence; or
+- death from any cause.
+
+The public dataset contains:
+
+- randomization date;
+- DFS follow-up date; and
+- recurrence-or-death status.
+
+DFS time will be calculated from the available dates.
+
+Participants without recurrence or death will be censored using the available
+DFS follow-up date.
+
+The original protocol specifies more detailed censoring based on last tumour
+assessment and alternative anticancer treatment. Those elements cannot be fully
+reconstructed from the public dataset.
+
+The resulting DFS analysis will therefore be labeled as a supportive
+public-data analysis rather than an exact reproduction of the protocol-defined
+analysis.
+
+Kaplan-Meier curves, numbers at risk, event counts, and descriptive survival
+estimates will be reported by randomized treatment group.
+
+No confirmatory DFS treatment-effect claim will be made.
+
+---
+
+## 18. Overall survival
+
+OS is defined as time from randomization to death from any cause.
+
+The public dataset contains:
+
+- randomization date;
+- OS follow-up date; and
+- death status.
+
+Participants without a recorded death will be censored at the available
+last-known follow-up date.
+
+Kaplan-Meier curves, numbers at risk, and event counts will be reported by
+randomized treatment group.
+
+OS is a supportive outcome and will not be interpreted as a confirmatory
+treatment-effect endpoint.
+
+---
+
+## 19. Safety analyses
+
+Safety analyses will use the protocol-defined safety population where this
+population can be reconstructed.
+
+The public dataset contains maximum CTCAE grades for specified adverse-event
+categories rather than a complete event-level adverse-event database.
+
+For each available adverse-event category, summaries will include:
+
+- number and percentage of participants with any recorded grade above 0;
+- maximum CTCAE grade distribution; and
+- number and percentage with grade ≥3 where applicable.
+
+No treatment-emergent adverse-event analysis will be claimed because event onset
+dates relative to treatment exposure are not available.
+
+The following will not be reconstructed from the released dataset:
+
+- recurrent AE episodes;
+- AE duration;
+- AE onset timing;
+- complete SAE reporting;
+- treatment-emergent timing;
+- full causality assessment; or
+- expedited pharmacovigilance reporting.
+
+Safety results will be described only to the extent supported by the released
+variables.
+
+---
+
+## 20. Multiplicity
+
+Grade ≥2 HFS is the sole primary efficacy endpoint.
+
+No new confirmatory multiplicity procedure will be introduced for this
+independent re-analysis.
+
+Secondary endpoints will be interpreted as supportive or exploratory.
+
+Two-sided 95% confidence intervals for secondary outcomes will not be interpreted
+as multiplicity-controlled confirmatory intervals.
+
+---
+
+## 21. Subgroup analyses
+
+No formal subgroup treatment-effect analyses are planned in SAP Version 1.0.
+
+This decision is intended to keep the independent analysis focused and to avoid
+data-driven subgroup exploration.
+
+If subgroup analyses are later added, they will be documented as post-SAP
+analyses and interpreted as exploratory.
+
+---
+
+## 22. Statistical software
+
+Primary statistical analyses and regulatory-style statistical outputs will be
+produced using SAS.
+
+The SAS version and execution environment will be recorded in the analysis
+documentation.
+
+R may be used independently to validate selected statistical results.
+
+Any difference between SAS and independent validation results will be resolved
+before final statistical outputs are released.
+
+---
+
+## 23. Planned statistical outputs
+
+The core planned outputs are:
+
+1. participant disposition;
+2. demographic and baseline characteristics;
+3. primary grade ≥2 HFS analysis;
+4. standardized treatment risks, adjusted risk difference, and adjusted risk
+   ratio;
+5. reproduction of the original stratified CMH analysis;
+6. primary endpoint sensitivity analyses;
+7. HFS grade by treatment cycle;
+8. grade 2 and grade 3 HFS summaries;
+9. HFS-related capecitabine modification;
+10. HF-QoL repeated-measures analysis;
+11. HF-QoL treatment-profile figure;
+12. supporting QLQ-C30 and QLQ-BR23 summaries;
+13. DFS Kaplan-Meier analysis;
+14. OS Kaplan-Meier analysis;
+15. adverse-event summary by category; and
+16. adverse-event summary by maximum severity.
+
+Detailed table, listing, and figure shells will be maintained separately from
+this SAP.
+
+---
+
+## 24. Known limitations of the public dataset
+
+The publicly released GLORIOUS dataset is not equivalent to the complete
+clinical trial database used by the original investigators.
+
+Known limitations relevant to this SAP include:
+
+- absence of exact timing for non-HFS-related capecitabine modification;
+- insufficient information to reconstruct every protocol deviation;
+- limited longitudinal capecitabine-exposure information;
+- absence of exact last HFS-assessment dates for participants without grade ≥2
+  HFS;
+- adverse-event data represented primarily as maximum participant-level grades;
+  and
+- incomplete information required to reproduce some protocol-defined
+  operational variables and censoring rules.
+
+Missing information will not be reconstructed through unsupported assumptions.
+
+When an original endpoint cannot be reproduced defensibly, the analysis will
+be simplified, clearly relabeled, or omitted.
+
+---
+
+## 25. SAP deviations
+
+Any change to the methods specified in SAP Version 1.0 will be documented.
+
+For each deviation, the following will be recorded:
+
+- SAP section affected;
+- original specification;
+- revised specification;
+- reason for the change;
+- date of the change; and
+- whether the relevant treatment results had already been inspected.
+
+No analysis method will be changed solely because an alternative method produces
+a more favorable treatment result.
+
+---
+
+## 26. SAP finalization
+
+This document constitutes Version 1.0 of the independent GLORIOUS Statistical
+Analysis Plan.
+
+The statistical methods specified above are considered locked for the planned
+primary re-analysis as of 14 September 2026.
+
+Subsequent methodological changes will be treated as documented SAP deviations.

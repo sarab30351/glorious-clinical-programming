@@ -1,0 +1,25 @@
+Variable,Label,Type,Source,Derivation,Expected Values / Units,Decision or Limitation
+STUDYID,Study Identifier,Character,ADSL.STUDYID,Copy,GLORIOUS,Study-level key
+USUBJID,Unique Subject Identifier,Character,ADSL.USUBJID,Copy,GLORIOUS-ID,Subject key; one per parameter
+SUBJID,Subject Identifier,Character,ADSL.SUBJID,Copy,,
+SITEID,Study Centre,Character,ADSL.SITEID,Copy,,Anonymised centre
+TRT01P,Planned Treatment,Character,ADSL.TRT01P,Copy randomized assignment,,Not verified actual treatment
+TRT01PN,Planned Treatment Numeric,Numeric,ADSL.TRT01PN,Copy randomized assignment code,0=PBO; 1=MEC,
+HRSTAT,Hormone Receptor Status,Character,ADSL.HRSTAT,Copy,,
+HRSTATN,Hormone Receptor Status Numeric,Numeric,ADSL.HRSTATN,Copy,,
+ITTFL,Intent-To-Treat Flag,Character,ADSL.ITTFL,Copy,Y,ITT all randomized
+PPFL,Reconstructed Per-Protocol Flag,Character,ADSL.PPFL,Copy,Y; N,Compliance-based approximation
+ASEQ,Analysis Sequence Number,Numeric,Derived,1 for DFS; 2 for OS,1; 2,Unique within participant
+PARAMCD,Parameter Code,Character,Derived,DFS for recurrence/death; OS for death,DFS; OS,Two records per participant
+PARAM,Parameter,Character,Derived,Disease-Free Survival or Overall Survival,,Supportive endpoints
+PARAMN,Parameter Numeric Code,Numeric,Derived,1=DFS;2=OS,1;2,
+STARTDT,Risk Start Date,Date,ADSL.RANDDT; source.Randomization_time,Copy validated randomization date,YYYY-MM-DD,"Randomization, not treatment start"
+ADT,Analysis Date,Date,Raw DFS_follow_up_time / OS_follow_up_time,Copy released follow-up or event date,YYYY-MM-DD,Not protocol reconstructed assessment
+AVAL,Analysis Value,Numeric,STARTDT; ADT,Calendar days ADT minus STARTDT,Days >=0,No +1 offset
+AVALU,Analysis Value Unit,Character,Derived,DAYS,DAYS,
+CNSR,Censoring Indicator,Numeric,Raw Recurrence_or_death_status / Death_status,0 when source event=1; 1 when event=0,0=event; 1=censored,Not original protocol censoring algorithm
+EVNTDESC,Event/Censor Description,Character,Source event indicator,DFS recurrence or death; OS death; else censored at released follow-up,,Do not infer recurrence subtype
+ANL01FL,Primary Analysis Record Flag,Character,ITTFL; observed date/status,Y on all observed rows in released data,Y,Designates usable descriptive survival record
+SRCFILE,Source Workbook,Character,Anonymised_data.xlsx,Fixed provenance label,Anonymised_data.xlsx,"Input CSV is workbook-derived, not SDTM"
+SRCVAR,Source Follow-Up Variable,Character,Raw workbook field,DFS_follow_up_time / OS_follow_up_time,,
+SRCSTVAR,Source Event Indicator Variable,Character,Raw workbook field,Recurrence_or_death_status / Death_status,,

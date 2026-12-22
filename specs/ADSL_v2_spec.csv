@@ -1,0 +1,34 @@
+Variable,Label,Type,Source,Derivation,Expected Values / Units,Decision or Limitation
+STUDYID,Study Identifier,Character,DM.STUDYID,Copy,,Study identification
+USUBJID,Unique Subject Identifier,Character,DM.USUBJID,Copy; must be unique,,Primary subject key
+SUBJID,Subject Identifier,Character,DM.SUBJID,Copy,,Anonymised original participant ID
+SITEID,Study Center Identifier,Character,DM.SITEID,Copy,,"Anonymised site code, not institution"
+AGE,Age,Numeric,DM.AGE,Convert to numeric,,Recorded age in years
+AGEU,Age Units,Character,DM.AGEU,Copy,YEARS,YEARS
+AGEGR1,Age Group 1,Character,DM.AGE,<60 or >=60,,Analysis age group
+AGEGR1N,Age Group 1 (Numeric),Numeric,DM.AGE,0 if age <60; 1 if >=60,,Analysis age group code
+HRSTAT,Hormone Receptor Status,Character,SC.SCSTRESC where SCTESTCD=HRSTAT,NEGATIVE or POSITIVE,NEGATIVE; POSITIVE,Randomization stratification factor
+HRSTATN,Hormone Receptor Status (Numeric),Numeric,SC.SCORRES where SCTESTCD=HRSTAT,0=NEGATIVE; 1=POSITIVE,0=NEGATIVE; 1=POSITIVE,Stratification factor code
+ARMCD,Planned Arm Code,Character,DM.ARMCD,Copy,PBO; MEC,PBO or MEC
+ARM,Planned Arm Description,Character,DM.ARM,Copy,,Original planned arm description
+TRT01P,Planned Treatment for Period 1,Character,DM.ARM,Copy randomized assignment,,Planned treatment; includes common capecitabine
+TRT01PN,Planned Treatment for Period 1 (Numeric),Numeric,DM.ARMCD,PBO=0; MEC=1,0=placebo; 1=methylcobalamin,Study-specific numeric treatment code
+TRT01A,Actual Treatment for Period 1,Character,Unavailable; DM.ACTARM blank,Missing,missing; not established,Actual treatment not established
+TRT01AN,Actual Treatment for Period 1 (Numeric),Numeric,Unavailable; DM.ACTARMCD blank,Missing,missing; not established,Actual treatment not established
+RANDDT,Randomization Date,Date,DM.RFSTDTC,Parse ISO 8601 YYYY-MM-DD,,Reference date defined by mapping as randomization; not first dose
+DTHFL,Death Flag,Character,DM.DTHFL,"Copy; Y for death, else missing",Y or missing,Never infer N from missing
+DTHDT,Death Date,Date,DM.DTHDTC,Parse ISO 8601 YYYY-MM-DD,,Available for four deaths
+COMPLPCT,Reported Randomized Treatment Compliance (%),Numeric,FA.FASTRESN where FATESTCD=TRTCOMP and FAOBJ=RANDOMIZED STUDY TREATMENT,Copy numeric percent; check against 100*FAORRES,0–100 %,"Percentage 0-100, not fraction"
+ITTFL,Intent-to-Treat Population Flag,Character,DM randomized population,Y for each randomized record,Y,All 234 randomized participants
+PPFL,Reconstructed Per-Protocol Population Flag,Character,FA.FASTRESN,Y if >=80; N if <80; missing if unknown,Y; N,Reconstructed population; cannot verify all protocol deviations
+SAFFL,Safety Population Flag,Character,EX/EC actual randomized study treatment administration unavailable,Missing,missing; not established,No verified at-least-one-dose receipt
+MENOSTAT,Menopausal Status,Character,RP.RPSTRESC where RPTESTCD=MENOSTAT,Copy standardized menopausal category,PREMENOPAUSAL; POSTMENOPAUSAL,Baseline status; RP does not supply observation date
+MENOSTN,Menopausal Status (Numeric),Numeric,RP.RPORRES where RPTESTCD=MENOSTAT,0=PREMENOPAUSAL; 1=POSTMENOPAUSAL,0=pre; 1=post,Study-specific source code
+TNMSTAGE,Reported Breast Cancer Stage,Character,RS.RSSTRESC where RSTESTCD=BCSTAGE,Copy I/II/III,I; II; III,Staging system and edition unspecified; do not claim AJCC edition
+TNMSTGN,Reported Stage Group (Numeric),Numeric,RS.RSORRES where RSTESTCD=BCSTAGE,Copy 1/2/3,1=I; 2=II; 3=III,Source describes TNM stage category; no TNM components
+CHEMOGRP,Previous Chemotherapy Category,Character,CM.CMTRT + CM.CMOCCUR where CMCAT=PRIOR ANTICANCER THERAPY,CHEMOTHERAPY/N -> NONE; ANTHRACYCLINE AND TAXANE/Y or TAXANE/Y -> respective category,NONE; ANTHRACYCLINE AND TAXANE; TAXANE,17 explicit negative CM records added after mapping v1.1; mapping must be reconciled
+CHEMOGRN,Previous Chemotherapy Category (Numeric),Numeric,CM.CMTRT + CM.CMOCCUR where CMCAT=PRIOR ANTICANCER THERAPY,NONE=0; ANTHRACYCLINE AND TAXANE=1; TAXANE=2,0=none; 1=anthracycline and taxane; 2=taxane,Codes reproduce released raw chemo variable; source audit 234/234
+CAPDOSE,Initial Capecitabine Total Daily Dose,Numeric,EC.ECDOSTOT where ECTRT=CAPECITABINE,Copy numeric initial total daily dose,,Dose prescribed/reported; cannot infer actual first-dose administration
+CAPDOSU,Initial Capecitabine Dose Unit,Character,"EC.ECDOSU, EC.ECDOSTOT",mg/day because ECDOSTOT is a total DAILY dose,mg/day,EC unit mg refers to total amount; ADSL labels frequency explicitly
+CAPGR1,Initial Capecitabine Dose Group,Character,EC.ECDOSTOT,<=3000 or >3000 mg/day,<=3000; >3000,Group threshold documented in raw source and mapping v1.1
+CAPGR1N,Initial Capecitabine Dose Group (Numeric),Numeric,EC.ECDOSTOT,0 if <=3000; 1 if >3000,0=<=3000; 1=>3000,Study-specific category code

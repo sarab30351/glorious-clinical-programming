@@ -1,0 +1,21 @@
+Variable,Type,Source,Derivation,Decision_or_limitation,Role
+STUDYID,Character,ADSL.STUDYID,Copy,Study identifier; GLORIOUS,Subject identification
+USUBJID,Character,ADSL.USUBJID,Copy; unique subject roster,All 234 randomized participants,Subject identification
+SUBJID,Character,ADSL.SUBJID,Copy,Study participant code,Subject identification
+SITEID,Character,ADSL.SITEID,Copy,Study centre adjustment variable,Analysis covariate
+TRT01P,Character,ADSL.TRT01P,Copy,Randomized treatment label,Treatment assignment
+TRT01PN,Numeric,ADSL.TRT01PN,"0=Placebo, 1=Methylcobalamin",Not actual exposure,Treatment assignment
+HRSTAT,Character,ADSL.HRSTAT,Copy,HR status stratification factor,Analysis covariate
+HRSTATN,Numeric,ADSL.HRSTATN,Copy,"0=Negative, 1=Positive",Analysis covariate
+ITTFL,Character,ADSL.ITTFL,Copy,Y=Randomized; not conditioned on observed outcome,Population flag
+PPFL,Character,ADSL.PPFL,Copy,Y/N based on 80% compliance; reconstructed,Population flag
+ASEQ,Numeric,Generated,1 for HFS2PLUS; 2 for HFSFINAL,Unique per participant,Sequence
+PARAMCD,Character,Generated,HFS2PLUS or HFSFINAL,Each <=8 characters,Parameter code
+PARAM,Character,Generated,Descriptive parameter label,See R script,Parameter label
+PARAMN,Numeric,Generated,1=HFS2PLUS; 2=HFSFINAL,Order of parameters,Parameter order
+AVAL,Numeric,FA.FASTRESN,HFS2PLUS: 1 if grade 2/3 else 0 if grade 0/1; HFSFINAL: original grade,Missing remains missing,Analysis value
+AVALC,Character,FA.FASTRESN,HFS2PLUS: Y/N; HFSFINAL: 0/1/2/3 as character,Missing remains missing,Character analysis value
+ANL01FL,Character,ADSL.ITTFL and derived AVAL,Y for HFS2PLUS record if ITT and nonmissing; else missing,Defines observed ITT primary rows,Analysis record flag
+SRCDOM,Character,FA,Constant FA,Accepted FA summary,Traceability
+SRCVAR,Character,FA.FASTRESN,Constant FASTRESN,Numeric source grade,Traceability
+SRCSEQ,Numeric,FA.FASEQ,Copy sequence of accepted M15 FA record,Source key with USUBJID and SRCDOM,Traceability

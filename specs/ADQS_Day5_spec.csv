@@ -1,0 +1,28 @@
+Variable,Type,Derivation or source,Interpretation / limitation
+STUDYID,Character,ADSL.STUDYID,Study identifier; one record per participant/parameter/analysis visit.
+USUBJID,Character,ADSL.USUBJID,"Participant ID, joint analysis key with PARAMCD and AVISITN."
+SUBJID,Character,ADSL.SUBJID,Deidentified source participant number.
+SITEID,Character,ADSL.SITEID,Centre adjustment in SAP HF-QoL model.
+TRT01P,Character,ADSL.TRT01P,"Randomized treatment, not actual administration."
+TRT01PN,Integer,ADSL.TRT01PN,0 placebo; 1 methylcobalamin.
+HRSTAT,Character,ADSL.HRSTAT,Hormone receptor status for model adjustment.
+HRSTATN,Integer,ADSL.HRSTATN,0 negative; 1 positive.
+ITTFL,Character,ADSL.ITTFL,All 234 randomized participants Y.
+PPFL,Character,ADSL.PPFL,Operational reconstructed PP flag; not protocol-verified.
+ASEQ,Integer,1..9 per USUBJID,"Ordering of parameter/visit combinations, not source assessment sequence."
+PARAMCD,Character,HFQOL/C30TOT/BR23TOT,Local ADaM codes; C30TOT and BR23TOT are NOT standardized EORTC QS codes.
+PARAM,Character,Parameter labels,Explicitly label EORTC totals source-reported and unverified.
+PARAMN,Integer,1 HFQOL; 2 C30TOT; 3 BR23TOT,Parameter order.
+AVISITN,Integer,1 baseline; 2 end cycle 4; 3 end treatment,Local ADaM analysis visit numbering; NOT an SDTM VISITNUM derivation.
+AVISIT,Character,BASELINE / END OF CYCLE 4 / END OF TREATMENT,Protocol visit labels; dates unavailable.
+AVAL,Numeric,HFQOL: QS.QSSTRESN; C30/BR23: released workbook total,"No imputation, capping, EORTC rescaling, or item-level reconstruction. Four NA per parameter/visit."
+BASE,Numeric,Baseline AVAL of same participant/parameter,Repeated across three analysis visits; missing if baseline unavailable.
+CHG,Numeric,Postbaseline AVAL - BASE,Missing at baseline and if AVAL or BASE unavailable; unverified EORTC score-unit meaning.
+ABLFL,Character,Y for nonmissing baseline record; blank otherwise,"Analysis baseline visit, not QSLOBXFL or actual-pre-exposure baseline."
+ANL01FL,Character,Y on nonmissing postbaseline HFQOL with nonmissing BASE; blank otherwise,HF-QoL model-eligible records for SAP §15; EORTC records not flagged for confirmatory model.
+MISSINGFL,Character,Y when released score missing; blank otherwise,Source README identifies four participants who did not complete questionnaires.
+SCORETYP,Character,RELEASED HF-QOL TOTAL (LOCAL) or SOURCE-REPORTED EORTC TOTAL (UNVERIFIED),Prevents misinterpretation of EORTC totals as validated 0–100 instrument subscales.
+SRCFILE,Character,"qs.csv (HFQOL), Anonymised_data.xlsx (EORTC)","Score provenance; Excel read directly, no staged source CSV."
+SRCVAR,Character,QSSTRESN or one of six QLQ_C30/QLQ_BR23 workbook source columns,Source variable at the analysis visit.
+SRCMAPID,Character,M33–M41,Corresponding source mapping ID in GLORIOUS_CDISC_Mapping_v1.2.xlsx.
+QSSEQ,Character,QS.QSSEQ for HFQOL; blank for EORTC,EORTC totals deliberately NOT inserted into SDTM QS pending Q15.

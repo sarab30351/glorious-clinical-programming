@@ -1,0 +1,24 @@
+Variable,Type,Source,Derivation,Decision or limitation
+STUDYID,Character,DM.STUDYID,Copy,Study identification
+USUBJID,Character,DM.USUBJID,Copy; must be unique,Primary subject key
+SUBJID,Character,DM.SUBJID,Copy,Anonymised original participant ID
+SITEID,Character,DM.SITEID,Copy,"Anonymised site code, not institution"
+AGE,Numeric,DM.AGE,Convert to numeric,Recorded age in years
+AGEU,Character,DM.AGEU,Copy,YEARS
+AGEGR1,Character,DM.AGE,<60 or >=60,Analysis age group
+AGEGR1N,Numeric,DM.AGE,0 if age <60; 1 if >=60,Analysis age group code
+HRSTAT,Character,SC.SCSTRESC where SCTESTCD=HRSTAT,NEGATIVE or POSITIVE,Randomization stratification factor
+HRSTATN,Numeric,SC.SCORRES where SCTESTCD=HRSTAT,0=NEGATIVE; 1=POSITIVE,Stratification factor code
+ARMCD,Character,DM.ARMCD,Copy,PBO or MEC
+ARM,Character,DM.ARM,Copy,Original planned arm description
+TRT01P,Character,DM.ARM,Copy randomized assignment,Planned treatment; includes common capecitabine
+TRT01PN,Numeric,DM.ARMCD,PBO=0; MEC=1,Study-specific numeric treatment code
+TRT01A,Character,Unavailable; DM.ACTARM blank,Missing,Actual treatment not established
+TRT01AN,Numeric,Unavailable; DM.ACTARMCD blank,Missing,Actual treatment not established
+RANDDT,Date,DM.RFSTDTC,Parse ISO 8601 YYYY-MM-DD,Reference date defined by mapping as randomization; not first dose
+DTHFL,Character,DM.DTHFL,"Copy; Y for death, else missing",Never infer N from missing
+DTHDT,Date,DM.DTHDTC,Parse ISO 8601 YYYY-MM-DD,Available for four deaths
+COMPLPCT,Numeric,FA.FASTRESN where FATESTCD=TRTCOMP and FAOBJ=RANDOMIZED STUDY TREATMENT,Copy numeric percent; check against 100*FAORRES,"Percentage 0-100, not fraction"
+ITTFL,Character,DM randomized population,Y for each randomized record,All 234 randomized participants
+PPFL,Character,FA.FASTRESN,Y if >=80; N if <80; missing if unknown,Reconstructed population; cannot verify all protocol deviations
+SAFFL,Character,EX/EC actual randomized study treatment administration unavailable,Missing,No verified at-least-one-dose receipt

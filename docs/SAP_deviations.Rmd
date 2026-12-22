@@ -1,0 +1,152 @@
+---
+title: "SAP_deviations"
+author: "S.B"
+date: "2026-12-04"
+output: html_document
+---
+### DEV-001: Primary endpoint confidence interval estimation
+
+**Reference:** SAP v1.0, Section 9.6
+
+**Planned method:** Participant-level nonparametric percentile bootstrap with 2,000 replicates, resampled within randomized treatment groups.
+
+**Observed issue:** Quasi-complete separation was detected by SAS in 1,429 of 2,000 replicates (71.45%). Centre-level diagnostics identified separation conditions in 1,558 replicates (77.90%), including 129 replicates for which numerical convergence was reported. At least one study centre was absent in 31 replicates.
+
+Restricting inference to successfully converged replicates could distort the bootstrap distribution.
+
+**Alternative method:** Retain the original maximum likelihood logistic regression and marginal standardization estimator. Replace percentile bootstrap confidence intervals with two-sided 95% Wald confidence intervals based on influence-function robust variance estimation, using the log scale for the risk ratio.
+
+A stratification-corrected variance estimator will be evaluated as a supporting analysis.
+
+**Impact:** The primary estimand, analysis population, endpoint, adjustment variables and point estimation procedure remain unchanged. Only the uncertainty estimation procedure is modified.
+
+Firth and FLIC estimates are retained as exploratory sensitivity analyses.
+
+**Status:** 
+**Date of methodological change:** 2026-12-04.
+
+**Treatment results previously inspected:** Yes. The original adjusted treatment-effect estimates had been inspected before the alternative confidence interval method was selected. The change was motivated by frequent separation during bootstrap estimation, not by the magnitude or statistical significance of the treatment effect.
+
+**Analytical validation:** SAS results agreed with independent Python calculations within numerical tolerance. All 234 participants were retained, with no missing predictions or influence-function values.
+
+**Supporting variance comparison:**
+
+| Measure | Robust variance | Stratification-corrected variance |
+|---|---|---|
+| Adjusted RD | −0.144476 | −0.144476 |
+| 95% CI | (−0.247223, −0.041730) | (−0.244967, −0.043985) |
+| Adjusted RR | 0.502390 | 0.502390 |
+| 95% CI | (0.300312, 0.840446) | (0.304148, 0.829846) |
+
+The robust variance estimator without the explicit stratification correction was retained for primary reporting because of sparse randomization strata. The stratification-corrected results were retained as a supporting comparison.
+
+**Limitations:** Both methods rely on asymptotic approximations. Trial-specific finite-sample confidence interval coverage was not established.
+
+**Status:** Implemented and numerically validated. Reported in T14.2.1 on 2026-12-07. Final methodological review pending.
+
+### Additional analytical implementation notes
+
+**IMP-001: Exploratory penalized regression**
+
+Firth logistic regression and Firth logistic regression with intercept correction (FLIC) were investigated following the identification of bootstrap separation. Neither replaced the original primary estimator. These analyses were post-hoc and exploratory; bootstrap stability and confidence intervals for these estimators were not evaluated.
+
+**IMP-002: Unadjusted confidence intervals**
+
+Reference: SAP Section 9.7.
+
+Unadjusted risk difference confidence intervals were calculated using the Wald method. Risk ratio confidence intervals were calculated using the Katz log-scale method. Both used a two-sided 95% confidence level.
+
+**IMP-003: Reproduction of original inference**
+
+Reference: SAP Section 9.8.
+
+The stratified CMH test was implemented with continuity correction to reproduce the original investigators' analytical procedure. The resulting one-sided p-value was 0.003327, consistent with the published result after rounding.
+
+**Extension to Section 12 (2026-12-08):** The reconstructed PP analysis will retain logistic regression and marginal standardization, with confidence intervals calculated using a general empirical sandwich variance estimator and the delta method. The randomized treatment assignment probability is not assumed to remain valid following adherence-based selection. The PP population retains sparse centres, and the original bootstrap procedure has not been repeated. PP point estimates were inspected before this variance estimation decision. The resulting estimates remain supportive rather than causal per-protocol estimates. 
+
+**Status:** Implemented and numerically validated on 2026-12-08. Results reported in T14.2.2. Final methodological review pending.
+
+**IMP-004: Non-HFS treatment modification sensitivity scenarios**
+
+**Date:** 2026-12-08
+
+**Reference:** SAP v1.0, Section 11.
+
+**Implementation:** Four descriptive scenarios were evaluated to assess sensitivity to non-HFS-related capecitabine modification:
+
+- S0: Original observed outcomes.
+- S1: Reclassify affected methylcobalamin non-events as events.
+- S2: Reclassify affected placebo non-events as events.
+- S3: Reclassify all affected non-events as events.
+
+All 234 ITT participants and all observed events were retained. Crude RD and RR were calculated for each scenario without confidence intervals.
+
+**Results:** RD ranged from −15.38 to −11.97 percentage points and RR from 0.486 to 0.588. All scenarios retained the direction of the original treatment effect.
+
+**Limitations:** Exact scenarios were defined after reviewing observed outcomes. Modification timing was unavailable; therefore, outcome reassignment represents a descriptive stress test rather than estimation of a hypothetical causal effect under uninterrupted treatment.
+
+**Status:** Implemented and numerically validated. No additional formal SAP deviation.
+
+**IMP-005: Cycle-specific HFS descriptive summaries**
+
+**Date:** 2026-12-09
+
+**Reference:** SAP v1.0, Section 13.1.
+
+**Implementation:** Recorded positive HFS grades were summarized by treatment arm and cycle (1–8), including any-grade HFS, grade ≥2, grade 2 and grade 3 counts.
+
+**Rationale:** Participant-level assessment availability could not be reconstructed. Recorded zeros were preserved but were not interpreted as confirmed absence of HFS.
+
+**Limitations:** Counts do not represent cycle-specific incidence. Participants may contribute to multiple cycles. Declining counts may reflect treatment modification, discontinuation, depletion of susceptibles or incomplete assessment rather than increased treatment tolerance.
+
+No percentages, inferential tests or longitudinal models were applied to cycle-specific grades.
+
+**Status:** Implemented and numerically validated. Consistent with SAP Section 13.1; no formal deviation.
+
+**IMP-006: Quality-of-life analysis and reporting**
+
+**Date:** 2026-12-12
+
+**Reference:** SAP v1.0, Sections 15–16.
+
+**Implementation:** HF-QoL was analyzed using the specified MMRM with REML estimation, an unstructured covariance matrix and Kenward-Roger inference. Visit-specific treatment contrasts, a joint treatment-profile test and the treatment-by-visit interaction were evaluated.
+
+Standard SAS least squares means were retained, using mean baseline HF-QoL and equal weighting across categorical adjustment variables.
+
+**Missingness:** Four randomized participants had no available questionnaire scores. Model estimation therefore included 230 participants and 460 post-baseline observations. No imputation was performed.
+
+**EORTC questionnaires:** QLQ-C30 and QLQ-BR23 source-reported totals were summarized descriptively because their scoring procedures could not be verified.
+
+**Limitations:** Missingness assumptions cannot be verified empirically. P-values are nominal, and clinical meaningfulness of the estimated HF-QoL differences has not been established.
+
+**Status:** Model implemented and numerically validated. Final reporting and residual diagnostics pending.
+
+### IMP-007: Survival reporting
+
+**Date:** 2026-12-16
+
+**Reference:** SAP v1.0, Sections 17–18.
+
+**Implementation:** DFS and OS were summarized using Kaplan–Meier estimates with pointwise 95% log-log confidence intervals at 365 and 730 days. Reporting times were selected after reviewing available follow-up.
+
+**Limitations:** Only eight DFS events and four deaths were observed. Median survival was not reached. Default truncated mean survival estimates were excluded, and no Cox regression was performed.
+
+**Status:** Implemented and numerically validated. No formal SAP deviation.
+
+### IMP-008 – Safety population and toxicity summaries
+
+Date: 2026-12-17
+
+Reference: SAP v1.0, Sections 6.3 and 19.
+
+Implementation: Safety summaries used participants with available
+safety data, grouped by randomized treatment. Maximum recorded
+CTCAE grades were summarized across 15 non-HFS toxicity categories.
+
+Rationale: Actual treatment receipt and adverse-event onset dates
+could not be reliably established from the public dataset.
+
+Limitations: No protocol-defined safety population or TEAE analysis
+was claimed. HFS was summarized separately under efficacy.
+
+Status: Implemented and numerically validated. No formal SAP deviation.

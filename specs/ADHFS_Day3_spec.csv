@@ -1,0 +1,23 @@
+Variable,Type,Source,Derivation,Decision_or_limitation
+STUDYID,Character,ADSL.STUDYID,Copy,GLORIOUS subject identifier
+USUBJID,Character,ADSL.USUBJID,Copy,Unique participant; 234 randomized
+SUBJID,Character,ADSL.SUBJID,Copy,Source subject code
+SITEID,Character,ADSL.SITEID,Copy,Prespecified adjustment factor
+TRT01P,Character,ADSL.TRT01P,Copy,"Randomized, not necessarily received, treatment"
+TRT01PN,Numeric,ADSL.TRT01PN,Copy,0 placebo; 1 methylcobalamin
+HRSTAT,Character,ADSL.HRSTAT,Copy,Adjustment factor
+HRSTATN,Numeric,ADSL.HRSTATN,Copy,0 negative; 1 positive
+ITTFL,Character,ADSL.ITTFL,Copy,All 234 randomized subjects
+PPFL,Character,ADSL.PPFL,Copy,Reconstructed adherence-based PP population
+ASEQ,Numeric,Generated,Unique PARAMN per subject,1–15; 15 only present among event cases
+PARAMCD,Character,Generated,HFS2PLUS / HFSFINAL / HFSCYC1–8 / HFS2ONLY / HFS3ONLY / HFSMOD / NHFSMOD / HFSONSET,"15 parameter codes, maximum 8 characters"
+PARAM,Character,Generated,Human-readable parameter label,Labels defined in build script
+PARAMN,Numeric,Generated,1–2: Day 2; 3–10: cycle; 11–12: exact grade; 13–14: modifications; 15: onset,Stable parameter order
+AVAL,Numeric,FA.FASTRESN; FA.FAORRES,M15: >=2 binary and final grade; M16–M23: source cycle grade; M15: grade=2 or 3 flags; M24/M25: NA category ->0 else 25/50/100; M26: onset days,Cycle zero not confirmed assessment; onset cases only
+AVALC,Character,FA.FASTRESN; FA.FASTRESC,Binary HFS flags Y/N; grade values 0–3; modification source labels; onset day as character,"Explicit NO MODIFICATION category, not missing"
+ANL01FL,Character,ADSL.ITTFL; M15,Y only for HFS2PLUS when ITT and outcome observed,All other parameters missing
+SRCDOM,Character,FA,Constant FA,Source domain
+SRCVAR,Character,FA.FASTRESN; FA.FAORRES,FASTRESN for grades and onset; FAORRES for modification,Modification standardized numeric field is empty
+SRCSEQ,Numeric,FA.FASEQ,Preserve FA sequence for each source finding,"Traceable with USUBJID, SRCDOM"
+CYCLE,Numeric,FA.VISITNUM; derived M16–M23,1–8 for HFSCYC1–8; missing otherwise,Does not establish an actual assessment
+AVALU,Character,FA.FASTRESU; source coding,PERCENT for modification; DAYS for onset; missing otherwise,"Modifications represent percentages, not observed dosage"
