@@ -1,26 +1,31 @@
 # macOS
 .DS_Store
 
-# Participant-level source data
-data/raw/Anonymised_data.xlsx
+# Participant-level data
+/data/raw/*
+!/data/raw/README.md
+/data/sdtm/
+/data/adam/
+/data/survival_followup.csv
 
-# Generated datasets
-data/sdtm/
-data/adam/
+# CDISC reference materials
+/SDTMIG*.pdf
+/SDTMIG*.xlsx
+/SDTM_CT*.xlsx
+/SDTM_v*.xlsx
 
-# Generated outputs
-output/
+# Outputs
+/output/*
+!/output/tables/
+!/output/figures/
 
-# R / RStudio
+# R and RStudio
 .Rhistory
 .RData
 .Rproj.user/
+.Renviron
 
-.DS_Store
-data/raw/Anonymised_data.xlsx
-data/sdtm/
-data/adam/
-output/
-.Rhistory
-.RData
-.Rproj.user/
+# Credentials and deployment metadata
+.env
+.env.*
+rsconnect/
