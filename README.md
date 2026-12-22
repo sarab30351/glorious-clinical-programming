@@ -25,7 +25,7 @@ Can methylcobalamin reduce capecitabine-induced hand-foot syndrome (HFS) in pati
 
 ## Scope & transparency
 
-This is an independent educational re-analysis, not the original trial or a regulatory submission. The adjusted CI uses robust analytical variance in place of the planned bootstrap; limitations of the available public data are documented in the dashboard. Independent replication of all model estimates is not claimed.
+This is an independent re-analysis. The adjusted CI uses robust analytical variance in place of the planned bootstrap; limitations of the available public data are documented in the dashboard.
 
 **Tools:** R · SAS · CDISC SDTM/ADaM · R Shiny · Git
 
