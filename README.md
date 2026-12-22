@@ -8,7 +8,27 @@ Can methylcobalamin reduce capecitabine-induced hand-foot syndrome (HFS) in pati
 
 ## From source data to results
 
-`Raw data → CDISC-informed SDTM → ADaM → SAS analysis → R Shiny`
+```mermaid
+flowchart LR
+    A["Public trial data"] --> B["CDISC-informed SDTM"]
+    B --> C["ADaM"]
+    C --> D["SAS<br/>Analysis & TLFs"]
+    D --> E["R Shiny"]
+    S["SAP & specifications"] -.-> B
+    S -.-> D
+    B -.-> Q["QC & validation"]
+    C -.-> Q
+    D -.-> Q
+
+    classDef pipeline fill:#EDE2E9,stroke:#5B3048,color:#3F2535;
+    classDef output fill:#5B3048,stroke:#5B3048,color:#FFFFFF;
+    classDef oversight fill:#F4F4F4,stroke:#A88B9E,color:#3F2535,stroke-dasharray:4 3;
+
+    class A,B,C pipeline;
+    class D,E output;
+    class S,Q oversight;
+    linkStyle default stroke:#A88B9E,stroke-width:1.5px;
+```
 
 - **Study design:** estimand specification, statistical analysis plan and source-data audit.
 - **Data engineering:** documented mappings, SDTM-style domains and ADaM derivations.
